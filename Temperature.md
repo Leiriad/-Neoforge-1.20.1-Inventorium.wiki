@@ -5,7 +5,8 @@ At the start of the game, you receive a starter kit with a **book** like this on
 
 ![2024-08-10 10_41_37-](https://github.com/user-attachments/assets/4442a116-73a7-4a6b-be74-a63f718c04b4) 
 
-You have partial leather **armor** and **wool** to protect yourself from the **cold**. For that, you need to use the following crafting recipe:  ![2024-08-10 10_49_59-Homeostatic - Minecraft Mods - CurseForge - Opera](https://github.com/user-attachments/assets/40a15c28-2615-4b79-888d-0994b7d49b96)
+You have partial leather **armor** and **wool** to protect yourself from the **cold**. For that, you need to use the following crafting recipe: 
+![2024-08-10 10_49_59-Homeostatic - Minecraft Mods - CurseForge - Opera](https://github.com/user-attachments/assets/40a15c28-2615-4b79-888d-0994b7d49b96)
 
 You can use the provided **candles** to add a **waterproof** layer to your armor, using the same crafting recipe (replacing the wool with the candles). 
 
