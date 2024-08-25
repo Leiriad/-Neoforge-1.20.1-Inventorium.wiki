@@ -7,7 +7,7 @@ At the start of the game, you receive a starter kit with a **book** like this on
 
 You have partial leather **armor** and **wool** to protect yourself from the **cold**. For that, you need to use the following crafting recipe:  ![2024-08-10 10_49_59-Homeostatic - Minecraft Mods - CurseForge - Opera](https://github.com/user-attachments/assets/40a15c28-2615-4b79-888d-0994b7d49b96)
 
-You can use the provided **candles **to add a **waterproof **layer to your armor, using the same crafting recipe (replacing the wool with the candles). 
+You can use the provided **candles** to add a **waterproof** layer to your armor, using the same crafting recipe (replacing the wool with the candles). 
 
 
 You will also need to stay **hydrated**. A **flask** is provided, which you can fill at any water source (except sinks, apparently). But be careful, this water must be **purified** before drinking! For that, I’ve given you some **charcoal**: you need to heat your flask in a furnace before you can drink it.
