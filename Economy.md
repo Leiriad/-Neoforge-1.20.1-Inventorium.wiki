@@ -1,8 +1,8 @@
-The modpack's economy is based on the **Create: Numismatic[Create: Numismatic](https://www.curseforge.com/minecraft/mc-mods/numismatics)** mod (@numismatic in the in-game search bar), **[Daily Reward](https://modrinth.com/mod/daily-rewards)**, and [Easy NPC](https://modrinth.com/mod/easy-npc) mods.
+The modpack's economy is based on the **Create: Numismatic[Create: Numismatic](https://www.curseforge.com/minecraft/mc-mods/numismatics)** mod (@numismatic in the in-game search bar), **[Daily Reward](https://modrinth.com/mod/daily-rewards)**, and **[Easy NPC](https://modrinth.com/mod/easy-npc)** mods.
 
 **1. Create: Numismatic**
 
-With **Create: Numismatic**, you benefit from a unique **currency**, the **cog**, which allows you to **trade** with other players and buy or sell products. It appears in this form: 
+With **Create: Numismatic[Create: Numismatic](https://www.curseforge.com/minecraft/mc-mods/numismatics)**, you benefit from a unique **currency**, the **cog**, which allows you to **trade** with other players and buy or sell products. It appears in this form: 
 
 ![2024-08-25 11_11_04-Inventorium](https://github.com/user-attachments/assets/4a94062e-1fc9-4245-ba3d-00b81c188791)
 
@@ -37,7 +37,7 @@ There are also other cool blocks you can create with this mod: [https://youtu.be
 
 **2. Daily Rewards**
 
-Daily Reward allows you to receive **rewards** when you regularly play the game.
+**[Daily Reward](https://modrinth.com/mod/daily-rewards)** allows you to receive **rewards** when you regularly play the game.
 
 ![2024-08-25 11_38_29-Inventorium](https://github.com/user-attachments/assets/5d04b395-e7bc-4bb5-8d76-8d842355e482)
 
@@ -51,7 +51,7 @@ Click on the reward to **claim** it!
 
 **3. Easy NPC**
 
-Easy NPC is the tool I use to create **characters** that assist players in the game and bridge the gap between the **vanilla economy** and Create: Numismatic.
+**[Easy NPC](https://modrinth.com/mod/easy-npc)** is the tool I use to create **characters** that assist players in the game and bridge the gap between the **vanilla economy** and Create: Numismatic.
 
 For example, you can create a banker who will convert diamonds and emeralds into gears, or a vendor who allows players to buy items that are unusually difficult to obtain (impossible crafting, illogical recipes, etc.).
 
