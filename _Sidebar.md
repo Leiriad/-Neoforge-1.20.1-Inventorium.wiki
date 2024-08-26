@@ -5,7 +5,7 @@
 ### [Economy](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Economy)
 * [Currency](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Create:-Numismatic)
 * [Rewards](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Rewards)
-* NPCs
+* [NPCs](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/NPCs)
 
 ### [Health](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Health)
 * Injuries
