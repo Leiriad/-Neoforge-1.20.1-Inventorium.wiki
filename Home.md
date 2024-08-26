@@ -1,6 +1,6 @@
 Welcome to the -Neoforge-1.20.1-Inventorium wiki, the wiki page for the modpack **Inventorium**!
 
-This modpack includes over 300 mods carefully selected to offer you a completely new Minecraft experience while retaining the features from my previous collection, Biotechnica.
+This modpack includes over **300 mods** carefully selected to offer you a completely new Minecraft experience while retaining the features from my previous collection, Biotechnica.
 
 Since the mods drastically change your gameplay experience, I'll try to guide you through this **wiki** so you can find your way around.
 
