@@ -8,7 +8,7 @@
 * [NPCs](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/NPCs)
 
 ### [Health](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Health)
-* Injuries
+* [Injuries](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Injuries)
 * [Temperature](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Temperature)
 
 ### [Recipe directory](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Recipe-directory)
