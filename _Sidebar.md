@@ -1,11 +1,11 @@
-# [Home](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki)
-# [Controls](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Controls)
-# [Economy](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Economy)
-* ## [Currency](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Create:-Numismatic)
-* ## Rewards
-* ## NPCs
+[Home](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki)
+[Controls](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Controls)
+[Economy](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Economy)
+* [Currency](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Create:-Numismatic)
+* Rewards
+* NPCs
 # [Health](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Health)
-* ## Injuries
-* ## [Temperature](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Temperature)
+* Injuries
+* [Temperature](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Temperature)
 # [Recipe directory](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Recipe-directory)
 # [Weapons and tools](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Weapons-and-Tools)
