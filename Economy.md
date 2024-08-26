@@ -4,8 +4,6 @@ The modpack's economy is based on the **Create: Numismatic[Create: Numismatic](h
 
 **[2. Daily Rewards](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Rewards)**
 
-
-
-**3. Easy NPC**
+**[3. Easy NPC](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/NPCs)**
 
 
