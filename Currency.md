@@ -26,6 +26,7 @@ You can also convert your coins into smaller or larger denominations using a **b
 
 
 A **bank card** can be purchased or crafted, allowing you to store your coins more efficiently. It is used in the terminal mentioned above. 
+
 ![red_card](https://github.com/user-attachments/assets/12aa5495-67fa-4a13-858c-d29296a451bf)
 
 
