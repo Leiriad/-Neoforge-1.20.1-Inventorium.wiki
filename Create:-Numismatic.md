@@ -1,4 +1,4 @@
-With **Create: Numismatic[Create: Numismatic](https://www.curseforge.com/minecraft/mc-mods/numismatics)**, you benefit from a unique **currency**, the **cog**, which allows you to **trade** with other players and buy or sell products. It appears in this form: 
+With **[Create: Numismatic](https://www.curseforge.com/minecraft/mc-mods/numismatics)**, you benefit from a unique **currency**, the **cog**, which allows you to **trade** with other players and buy or sell products. It appears in this form: 
 
 ![2024-08-25 11_11_04-Inventorium](https://github.com/user-attachments/assets/4a94062e-1fc9-4245-ba3d-00b81c188791)
 
