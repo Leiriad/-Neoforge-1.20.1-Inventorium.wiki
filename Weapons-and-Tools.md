@@ -9,3 +9,6 @@ If you equip a **hoe**, you can harvest your crops with a **right-click** withou
 
 
 If you prefer to **fight with two weapons**, that's possible with **[Better Combat](https://modrinth.com/mod/better-combat)**. Just replace your shield with a weapon of your choice.
+
+
+![2024-08-28_14 51 37](https://github.com/user-attachments/assets/b09bbfd0-a18c-4fd7-91f1-8a07aab88311)
