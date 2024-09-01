@@ -30,6 +30,8 @@ Here is the list of the other food mods that are available in Inventorium and wh
 
 * [**Let's Do Herbalbrews**](https://modrinth.com/mod/lets-do-herbalbrews): Focuses on herbal drinks and remedies, allowing players to brew teas and potions from various herbs. It adds a natural and holistic approach to brewing, with a focus on healing and wellness.
 
+* [**Let's Do Candelight**](https://modrinth.com/mod/lets-do-candlelight): Even if it's main focus is to provide candles and decorative lightning, it adds new food items including big meals and more which can be cooked in a frying pan or cooking pot.
+
 * [**Let's Do Vinery**](https://modrinth.com/mod/lets-do-vinery): Introduces vineyard management and winemaking to Minecraft. It adds grapevines, winemaking equipment, and recipes, allowing players to create and age their own wines.
 
 * [**Let's Do Nether Vinery**](https://modrinth.com/mod/lets-do-nethervinery): Expands the winemaking experience into the Nether, adding Nether-themed grapes and wines. It allows players to create unique wines that reflect the harsh environment of the Nether.
