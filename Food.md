@@ -41,6 +41,8 @@ Here is the list of the other food mods that are available in Inventorium and wh
 * [**Muffin's Picnic**](https://modrinth.com/mod/muffins-picnic): Adds picnic-related items and foods. It includes blankets, baskets, and various snacks that are perfect for setting up a picnic in your Minecraft world.
 
 
+
+
 ![2024-09-01_11 46 40_edit](https://github.com/user-attachments/assets/39892000-effc-4b94-b83a-a4dd05c75119)
 
 
