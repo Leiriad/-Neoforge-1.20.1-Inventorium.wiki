@@ -5,7 +5,7 @@
 ### [Weapons and tools](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Weapons-and-Tools)
 
 ### [Transportation](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Transportation)
-
+* [Horses](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Horses)
 ### [Economy](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Economy)
 * [Currency](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Create:-Numismatic)
 * [Rewards](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Rewards)
