@@ -2,7 +2,7 @@ Inventorium is an exploration oriented modpack so it needed to offer various way
 
 The starting means of transportation are feet and [**horses**](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Horses), we are in the begining of the XXth century after all. Then, you will be able to find teleportation points in the form of waystones.
 
-But as you know, the Create mod is a huge part of this modpack and is you want to unleash your imagination, why not try to make your own vehicle? A car ? A boat? An air ballon? You name it, as long as you find a way to make it work, Valkyrien Skies, Eureka and Clockwork will provide everything you need.
+But as you know, the Create mod is a huge part of this modpack and if you want to unleash your imagination, why not try to make your own vehicle? A car ? A boat? An air ballon? You name it. As long as you find a way to make it work, Valkyrien Skies, Eureka and Clockwork will provide everything you need.
 
 Of course, if you are of the wizard kind, you don't have to bother with all this, a levitation belt or a magical broom will do.   
 
