@@ -2,6 +2,10 @@
 
 ### [Controls](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Controls)
 
+### [Weapons and tools](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Weapons-and-Tools)
+
+### [Transportation](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Transportation)
+
 ### [Economy](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Economy)
 * [Currency](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Create:-Numismatic)
 * [Rewards](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Rewards)
@@ -15,4 +19,3 @@
 
 ### [Recipe directory](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Recipe-directory)
 
-### [Weapons and tools](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Weapons-and-Tools)
