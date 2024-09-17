@@ -1,0 +1,10 @@
+Inventorium is an exploration oriented modpack so it needed to offer various ways to travel be it to gather resources or to discover brand new locations.
+
+The starting means of transportation are feet and horses, we are in the begining of the XXth century after all. Then, you will be able to find teleportation points in the form of waystones.
+
+But as you know, the Create mod is a huge part of this modpack and is you want to unleash your imagination, why not try to make your own vehicle? A car ? A boat? An air ballon? You name it, as long as you find a way to make it work, Valkyrien Skies, Eureka and Clockwork will provide everything you need.
+
+Of course, if you are of the wizard kind, you don't have to bother with all this, a levitation belt or a magical broom will do.   
+
+
+![Capture_decran_423](https://github.com/user-attachments/assets/9abda208-4de8-414a-a1ac-9c9f220bffbe)
