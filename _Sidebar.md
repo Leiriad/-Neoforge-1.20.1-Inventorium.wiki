@@ -1,5 +1,7 @@
 ### [Home](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki)
 
+### [Installation](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Installation)
+
 ### [Controls](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Controls)
 
 ### [Weapons and tools](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Weapons-and-Tools)
