@@ -3,6 +3,7 @@
 ### [Installation](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Installation)
 * [**Modpack configuration**](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Modpack-configuration)
 * [**Optional textures and gameplay**](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Optional-textures-and-gameplay)
+* [**Deleting and reinstalling**](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Deleting-and-reinstalling)
 
 ### [Controls](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Controls)
 
