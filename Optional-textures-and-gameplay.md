@@ -1,4 +1,4 @@
-Some features I wanted to include in the modpack are under restrictions, so I couldn't provide them in the Modrinth link. If you want to have the full experience of Inventorium, I suggest you add these complementary elements. Be careful to choose a version for **1.20.1** Minecraft under **Forge or Neoforge**.
+Some features I wanted to include in the modpack are under restrictions, so I couldn't provide them in the Modrinth link. If you want to have the full experience of Inventorium, I suggest you add these complementary elements. Be careful to choose a version for **1.20.1** Minecraft under **Forge or Neoforge**. Make sure to put Stay True under the other resource packs!
 
 **GAMEPLAY**
 - [Physics Mod Pro](https://www.patreon.com/posts/physics-mod-pro-102372581?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_fan&utm_content=web_share): you'll have a lot more features than the version provided in the Modpack, like realistic liquid simulation that give much more life to the oceans. The modpack was created with this version so the config files should already be adapted.
