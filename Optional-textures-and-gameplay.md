@@ -1,4 +1,4 @@
-Some features I wanted to include in the modpack are under restrictions, so I couldn't provide them in the Modrinth link. If you want to have the full experience of Inventorium, I suggest you add these complementary elements. Be careful to choose a version for **1.20.1** Minecraft under **Forge or Neoforge**. Make sure to put Stay True under the other resource packs!
+Some features I wanted to include in the modpack are under restrictions, so I couldn't provide them in the Modrinth link. If you want to have the full experience of Inventorium, I suggest you download and add these complementary elements. Be careful to choose a version for **1.20.1** Minecraft under **Forge or Neoforge**. Make sure to put Stay True under the other resource packs!
 
 All additions can be done in "**folder**".
 
