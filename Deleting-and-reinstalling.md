@@ -19,3 +19,5 @@ Then you can delete your instance by right clicking on your profile and choosing
 or by going into "option", and clicking the red button on the bottom of the page.
 
 ![2024-10-10 19_37_30-Modrinth App](https://github.com/user-attachments/assets/f416c2fc-01ae-4972-8ebd-babee7e0f543)
+
+Please go to the installation page for the reinstallation instructions : [https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Installation](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Installation)
