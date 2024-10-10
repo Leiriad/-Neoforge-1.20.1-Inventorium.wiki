@@ -1,5 +1,10 @@
 Some features I wanted to include in the modpack are under restrictions, so I couldn't provide them in the Modrinth link. If you want to have the full experience of Inventorium, I suggest you add these complementary elements. Be careful to choose a version for **1.20.1** Minecraft under **Forge or Neoforge**. Make sure to put Stay True under the other resource packs!
 
+All additions can be done in "**folder**".
+
+![2024-08-28 15_21_28-Modrinth App](https://github.com/user-attachments/assets/aebe56ec-0b4b-4295-a6bd-06280b51bd11)
+
+
 **GAMEPLAY**
 - [Physics Mod Pro](https://www.patreon.com/posts/physics-mod-pro-102372581?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_fan&utm_content=web_share): you'll have a lot more features than the version provided in the Modpack, like realistic liquid simulation that give much more life to the oceans. The modpack was created with this version so the config files should already be adapted.
 - [Tissou's Zombie Pack](https://www.curseforge.com/minecraft/texture-packs/tissous-zombie-pack-optifine-1-7x-1-20/files/all?page=1&pageSize=20&version=1.20.1): even if I love the zombies in Minecraft, they can benefit from more charisma. This resources pack make them a lot scarier and varied.
