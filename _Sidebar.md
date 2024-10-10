@@ -1,6 +1,7 @@
 ### [Home](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki)
 
 ### [Installation](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Installation)
+* [**Modpack configuration**](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Modpack-configuration)
 
 ### [Controls](https://github.com/Leiriad/-Neoforge-1.20.1-Inventorium/wiki/Controls)
 
