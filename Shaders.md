@@ -1,4 +1,6 @@
-Even if Inventorium is Forge/Neoforge powered, I integrated Embeddium to replace Optifine (mainly for performance reasons), to which I added Oculus, its shader mod. So to use shaders, you only need to download them and to put them in the **"shaderpacks"** folder under **"Folder"**. You would need to deactivate the Dynamic Skies resource pack, as its features will be overridden by default. You can choose to keep it too: most shaders allow you to use others skies in their parameters.
+Even if Inventorium is Forge/Neoforge powered, I integrated Embeddium to replace Optifine (mainly for performance reasons), to which I added Oculus, its shader mod. So to use shaders, you only need to download them and to put them in the **"shaderpacks"** folder under **"Folder"**. 
+
+You would need to deactivate the [**Dramatic Sky**](https://modrinth.com/resourcepack/dramatic-skys) resource pack, as its features will be overridden by default. You can choose to keep it too: most shaders allow you to use others skies in their parameters.
 
 
 ![2024-08-28 15_21_28-Modrinth App](https://github.com/user-attachments/assets/0ad5f341-71a6-4891-a2c2-619d7b5145f4)
