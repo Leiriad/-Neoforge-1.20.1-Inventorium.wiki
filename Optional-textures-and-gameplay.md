@@ -15,7 +15,7 @@ All additions can be done in "**folder**".
 
 **TEXTURES**
 
-A global texture enhancement resource pack called Stay True is available in the modpack, but I use to add a few tweaking packs on top of it: 
+A global texture enhancement resource pack called [**Stay True**](https://www.curseforge.com/minecraft/texture-packs/stay-true) is available in the modpack, but I use to add a few tweaking packs on top of it: 
 
 - [Nature X](https://modrinth.com/resourcepack/nature-x) adds bushier plants that make your gardens and forests beautiful.
 - [My Minimal Armor](https://modrinth.com/resourcepack/minimal-armor-countxd/version/ZR9yRPAm) allows you to use a cropped version of the standard Minecraft armors so that you can show your skin underneath it.
