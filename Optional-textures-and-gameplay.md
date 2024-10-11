@@ -6,7 +6,7 @@ All additions can be done in "**folder**".
 
 
 **GAMEPLAY**
-- [Physics Mod Pro](https://www.patreon.com/posts/physics-mod-pro-102372581?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_fan&utm_content=web_share): you'll have a lot more features than the version provided in the Modpack, like realistic liquid simulation that give much more life to the oceans. The modpack was created with this version so the config files should already be adapted.
+- [Physics Mod Pro](https://www.patreon.com/posts/physics-mod-pro-102372581?utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=postshare_fan&utm_content=web_share): you'll have a lot more features than the version provided in the Modpack, like realistic liquid simulation that give much more life to the oceans. The modpack was created with this version so the config files should already be adapted. The Pro version has item physics so I recommend to toggle of the [**Item Physics**](https://modrinth.com/mod/itemphysic) mod in Modrinth's profile "content".
 - [Tissou's Zombie Pack](https://www.curseforge.com/minecraft/texture-packs/tissous-zombie-pack-optifine-1-7x-1-20/files/all?page=1&pageSize=20&version=1.20.1): even if I love the zombies in Minecraft, they can benefit from more charisma. This resources pack make them a lot scarier and varied.
 - [Better Dogs](https://modrinth.com/resourcepack/better-dogs): in real life, dogs come in a lot of different sizes and shapes so this resource pack allows you to turn your adopted wolf into a cute random breed.
 - [Blue's Better Cats](https://modrinth.com/resourcepack/mrblueyetis-better-cats) does the same with cat's breeds.
